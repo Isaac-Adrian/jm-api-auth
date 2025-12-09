@@ -1,0 +1,8 @@
+C:\Users\jmfikwi\Downloads\jm-api-auth\AnimalCrossingAPIAuth\obj\Debug\net8.0\AnimalCrossingAPI.csproj.AssemblyReference.cache
+C:\Users\jmfikwi\Downloads\jm-api-auth\AnimalCrossingAPIAuth\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\jmfikwi\Downloads\jm-api-auth\AnimalCrossingAPIAuth\obj\Debug\net8.0\AnimalCrossingAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jmfikwi\Downloads\jm-api-auth\AnimalCrossingAPIAuth\obj\Debug\net8.0\AnimalCrossingAPI.AssemblyInfoInputs.cache
+C:\Users\jmfikwi\Downloads\jm-api-auth\AnimalCrossingAPIAuth\obj\Debug\net8.0\AnimalCrossingAPI.AssemblyInfo.cs
+C:\Users\jmfikwi\Downloads\jm-api-auth\AnimalCrossingAPIAuth\obj\Debug\net8.0\AnimalCrossingAPI.csproj.CoreCompileInputs.cache
+C:\Users\jmfikwi\Downloads\jm-api-auth\AnimalCrossingAPIAuth\obj\Debug\net8.0\AnimalCrossingAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\jmfikwi\Downloads\jm-api-auth\AnimalCrossingAPIAuth\obj\Debug\net8.0\AnimalCrossingAPI.MvcApplicationPartsAssemblyInfo.cache

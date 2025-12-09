@@ -1,0 +1,32 @@
+using Microsoft.EntityFrameworkCore;
+
+namespace AnimalCrossingAPI.Authentication {
+    public class ScopeRequirement : IAuthorizationRequirement
+    {
+        public string RequiredScope {  get; }
+
+        public ScopeRequirement(string requiredScope)
+        {
+            RequiredScope = requiredScope;
+        }
+    }
+
+    public class ScopeAuthorizationHandler : AuthorizationHandler<ScopeRequirement>
+    {
+        protected override Task HandleRequirementAsync(AuthorizationHandlerContext context, ScopeRequirement requirement)
+        {
+            var scopeClaim = context.User.FindFirst("scope")?.Value;
+
+            if (scopeClaim != null)
+            {
+                var scopes = scopeClaim.Split(' ');
+                if (scopes.Contains(requirement.RequiredScope))
+                {
+                    context.Succeed(requirement);
+                }
+            }
+
+            return Task.CompletedTask;
+        }
+    }
+}
